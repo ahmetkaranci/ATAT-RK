@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustafa Kemal Atatürk</title>
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        // Özel Tailwind yapılandırması
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'ataturk-dark': '#111827', // Koyu mavi-gri
+                        'ataturk-darker': '#0f172a', // Daha koyu
+                        'ataturk-gold': '#d4af37', // Vurgu için altın rengi
+                        'ataturk-gold-light': '#fde68a',
+                    },
+                    backgroundImage: {
+                        // Sizin yüklediğiniz görselin yerine yerleştirilecek placeholder
+                        'hero-pattern': "linear-gradient(to bottom, rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 1)), url('https://placehold.co/1920x1080/0f172a/d4af37?text=Atatürk+Görseli')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Tipografi için ek stiller */
+        .text-shadow-gold {
+            text-shadow: 0 2px 4px rgba(212, 175, 55, 0.3);
+        }
+        .text-shadow-white {
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-ataturk-darker text-gray-200 font-sans antialiased">
+
+    <!-- Header / Navigasyon --><header class="fixed top-0 left-0 w-full bg-ataturk-darker bg-opacity-80 backdrop-blur-sm z-50 shadow-lg border-b border-gray-700">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-serif text-2xl font-bold text-white">
+                M. K. <span class="text-ataturk-gold">ATATÜRK</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#biyografi" class="text-gray-300 hover:text-ataturk-gold transition duration-300">Hayatı</a>
+                <a href="#donum-noktalari" class="text-gray-300 hover:text-ataturk-gold transition duration-300">Dönüm Noktaları</a>
+                <a href="#galeri" class="text-gray-300 hover:text-ataturk-gold transition duration-300">Galeri</a>
+                <a href="#mirasi" class="text-gray-300 hover:text-ataturk-gold transition duration-300">Mirası</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Alanı --><section id="hero" class="min-h-screen flex flex-col items-center justify-center text-center bg-hero-pattern px-6 pt-20">
+        <div class="max-w-4xl">
+            <h1 class="font-serif text-6xl md:text-8xl lg:text-9xl font-black text-white text-shadow-white tracking-tighter">
+                MUSTAFA KEMAL
+            </h1>
+            <h2 class="font-serif text-7xl md:text-9xl lg:text-[10rem] font-black text-ataturk-gold text-shadow-gold -mt-4 md:-mt-8 tracking-tighter">
+                ATATÜRK
+            </h2>
+            <p class="font-sans text-lg md:text-2xl text-gray-300 mt-8 max-w-3xl mx-auto">
+                "Benim naçiz vücudum elbet bir gün toprak olacaktır, ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır."
+            </p>
+            <div class="mt-12">
+                <a href="#biyografi" class="inline-block bg-ataturk-gold text-ataturk-dark font-bold py-3 px-8 rounded-lg text-lg uppercase tracking-wider hover:bg-ataturk-gold-light transition duration-300 shadow-lg">
+                    Keşfet
+                </a>
+            </div>
+        </div>
+        <!-- Aşağı kaydırma oku --><div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- 2. Biyografi Alanı --><section id="biyografi" class="py-24 lg:py-32 bg-ataturk-dark">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+                <!-- Resim --><div class="w-full lg:w-2/5">
+                    <img src="https://www.isteataturk.com/images/content/1_Mustafa_Kemal_Ataturk_Sivil_Giysili.jpg" 
+                         alt="[Mustafa Kemal Atatürk'ün sivil kıyafetli bir portresi]"
+                         class="rounded-lg shadow-2xl object-cover w-full h-full border-4 border-gray-700"
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x800/333/ccc?text=Görsel+Yüklenemedi';">
+                </div>
+                <!-- Metin --><div class="w-full lg:w-3/5">
+                    <h2 class="font-serif text-4xl lg:text-5xl font-bold text-ataturk-gold mb-6">Bir Milletin Kurtarıcısı</h2>
+                    <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                        Mustafa Kemal Atatürk (1881 - 10 Kasım 1938), Türk Kurtuluş Savaşı'nın askeri ve siyasi lideri, Türkiye Cumhuriyeti'nin kurucusu ve ilk Cumhurbaşkanıdır.
+                    </p>
+                    <p class="text-lg text-gray-300 leading-relaxed mb-6">
+                        Askeri dehası ile Çanakkale'de ve Kurtuluş Savaşı'nda zaferler kazanmış, siyasi vizyonu ile saltanatı kaldırarak modern, laik ve demokratik bir ulus devletin temellerini atmıştır.
+                    </p>
+                    <p class="text-lg text-gray-300 leading-relaxed">
+                        Yaptığı devrimler; eğitimden hukuka, dilden sanata kadar toplumun her alanını kapsamış ve Türkiye'yi muasır medeniyetler seviyesine çıkarma hedefini gütmüştür.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Dönüm Noktaları Alanı --><section id="donum-noktalari" class="py-24 lg:py-32 bg-ataturk-darker">
+        <div class="container mx-auto px-6">
+            <h2 class="font-serif text-4xl lg:text-5xl font-bold text-white text-center mb-16">Tarihe Yön Veren Adımlar</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Kart 1 --><div class="bg-ataturk-dark p-8 rounded-lg shadow-xl border border-gray-700 hover:border-ataturk-gold transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="font-serif text-5xl font-black text-ataturk-gold mb-4">1919</div>
+                    <h3 class="font-sans text-2xl font-bold text-white mb-3">Samsun'a Çıkış</h3>
+                    <p class="text-gray-400">Kurtuluş Savaşı'nın fiili başlangıcı ve milli mücadelenin ilk adımı.</p>
+                </div>
+                <!-- Kart 2 --><div class="bg-ataturk-dark p-8 rounded-lg shadow-xl border border-gray-700 hover:border-ataturk-gold transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="font-serif text-5xl font-black text-ataturk-gold mb-4">1920</div>
+                    <h3 class="font-sans text-2xl font-bold text-white mb-3">TBMM'nin Açılışı</h3>
+                    <p class="text-gray-400">"Egemenlik kayıtsız şartsız milletindir" ilkesiyle ulusal iradenin tecellisi.</p>
+                </div>
+                <!-- Kart 3 --><div class="bg-ataturk-dark p-8 rounded-lg shadow-xl border border-gray-700 hover:border-ataturk-gold transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="font-serif text-5xl font-black text-ataturk-gold mb-4">1923</div>
+                    <h3 class="font-sans text-2xl font-bold text-white mb-3">Cumhuriyet'in İlanı</h3>
+                    <p class="text-gray-400">Modern Türkiye'nin doğuşu ve yeni devletin yönetim şeklinin ilanı.</p>
+                </div>
+                <!-- Kart 4 --><div class="bg-ataturk-dark p-8 rounded-lg shadow-xl border border-gray-700 hover:border-ataturk-gold transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="font-serif text-5xl font-black text-ataturk-gold mb-4">1938</div>
+                    <h3 class="font-sans text-2xl font-bold text-white mb-3">Ebediyete İntikal</h3>
+                    <p class="text-gray-400">Fikirleri ve mirasıyla sonsuza dek yaşayacak olan liderin vefatı.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Galeri Alanı --><section id="galeri" class="py-24 lg:py-32 bg-ataturk-dark">
+        <div class="container mx-auto px-6">
+            <h2 class="font-serif text-4xl lg:text-5xl font-bold text-white text-center mb-16">Fotoğraflarla O</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Resim 1 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Mustafa_Kemal_Ataturk_1931_yili.jpg" alt="[Atatürk sivil kıyafetleriyle, 1931]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/444/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Sivil Kıyafetleriyle</p>
+                    </div>
+                </div>
+                <!-- Resim 2 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Mustafa_Kemal_Pasa_Canakkale_1915.jpg" alt="[Atatürk askeri üniformasıyla, Çanakkale]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/555/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Başkomutan</p>
+                    </div>
+                </div>
+                <!-- Resim 3 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Ataturk_ve_manevi_kizi_Ulku_1.jpg" alt="[Atatürk manevi kızı Ülkü ile]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/333/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Çocuk Sevgisi</p>
+                    </div>
+                </div>
+                <!-- Resim 4 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Mustafa_Kemal_Ataturk_TBMM_de.jpg" alt="[Atatürk Meclis'te konuşurken]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/444/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Meclis Kürsüsünde</p>
+                    </div>
+                </div>
+                <!-- Resim 5 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Mustafa_Kemal_Ataturk_Harf_Devrimi_Kayseri_1928.jpg" alt="[Atatürk harf devrimini anlatırken]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/555/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Başöğretmen</p>
+                    </div>
+                </div>
+                <!-- Resim 6 --><div class="group relative overflow-hidden rounded-lg shadow-xl aspect-square">
+                    <img src="https://www.isteataturk.com/images/content/Mustafa_Kemal_Ataturk_1937.jpg" alt="[Atatürk'ün karizmatik bir portresi, 1937]" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/600x600/333/ccc?text=Görsel+Yüklenemedi';">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-500 flex items-center justify-center p-4">
+                        <p class="text-white text-lg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-500">Ebedi Lider</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Sözü (Vecize) Alanı --><section id="vecize" class="py-24 lg:py-32 bg-ataturk-darker">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <svg class="w-20 h-20 text-ataturk-gold opacity-50 mx-auto mb-6" fill="currentColor" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M9.333 8c-2.21 0-4 1.79-4 4s1.79 4 4 4c0 1.48-1.927 3.5-3.333 5.333C4.667 23.667 4 25.133 4 26.667 4 28.28 5.72 30 8 30s4-1.72 4-3.333c0-1.533-.667-3-2-5.333C8.5 19.5 10.667 18 10.667 16c0-2.21-1.79-4-4-4S4.457 10 4 10.667C4 9.133 4.667 8 6.667 8 7.407 8 8.667 8 9.333 8zM22.667 8c-2.21 0-4 1.79-4 4s1.79 4 4 4c0 1.48-1.927 3.5-3.333 5.333C18 23.667 17.333 25.133 17.333 26.667c0 1.613 1.72 3.333 4 3.333s4-1.72 4-3.333c0-1.533-.667-3-2-5.333C21.833 19.5 24 18 24 16c0-2.21-1.79-4-4-4s-2.873 2-3.333 2.667C17.333 9.133 18 8 20 8c.74 0 2 0 2.667 0z"></path>
+            </svg>
+            <h3 class="font-serif text-3xl lg:text-5xl text-white leading-relaxed lg:leading-snug">
+                "Hayatta en hakiki mürşit ilimdir, fendir."
+            </h3>
+            <p class="font-sans text-2xl text-ataturk-gold mt-8">- Mustafa Kemal Atatürk</p>
+        </div>
+    </section>
+
+    <!-- 6. Mirası (Devrimler) Alanı --><section id="mirasi" class="py-24 lg:py-32 bg-ataturk-dark">
+        <div class="container mx-auto px-6">
+            <h2 class="font-serif text-4xl lg:text-5xl font-bold text-white text-center mb-16">Modern Türkiye'nin Mirası</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: Cumhuriyet (Bir bayrak veya bina) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">Cumhuriyetçilik</h3>
+                    </div>
+                    <p class="text-gray-300">Saltanatın kaldırılması ve egemenliğin halka verilmesi.</p>
+                </div>
+
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: Laiklik (Bir denge veya ay) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-1.8 0-3.6.3-5.4.9a10 10 0 0 0-5.3 5.3C.9 11.4.6 13.2.6 15c0 1.8.3 3.6.9 5.4a10 10 0 0 0 5.3 5.3c1.8.6 3.6.9 5.4.9s3.6-.3 5.4-.9a10 10 0 0 0 5.3-5.3c.6-1.8.9-3.6.9-5.4s-.3-3.6-.9-5.4a10 10 0 0 0-5.3-5.3C15.6 3.3 13.8 3 12 3Z"></path><path d="M12 3c0 6 3 11 9 13A9 9 0 0 1 12 3Z"></path></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">Laiklik</h3>
+                    </div>
+                    <p class="text-gray-300">Din ve devlet işlerinin ayrılması, inanç özgürlüğünün güvencesi.</p>
+                </div>
+
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: Kadın Hakları (Bir kadın figürü) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="4"></circle><path d="M16 20a4 4 0 0 0-8 0"></path></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">Kadın Hakları</h3>
+                    </div>
+                    <p class="text-gray-300">Kadınlara seçme ve seçilme hakkı başta olmak üzere sosyal hayatta eşitlik.</p>
+                </div>
+
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: Eğitim (Kitap) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">Eğitim Devrimi</h3>
+                    </div>
+                    <p class="text-gray-300">Harf Devrimi, Tevhid-i Tedrisat ve bilimin rehberliğinde eğitim seferberliği.</p>
+                </div>
+                
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: Hukuk (Terazi) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16.5l4-4-4-4"></path><path d="M8 7.5l-4 4 4 4"></path><path d="M12 2v20"></path><path d="M20 12H4"></path></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">Hukuk Devrimi</h3>
+                    </div>
+                    <p class="text-gray-300">Çağdaş medeni kanunun kabulü ve hukukun üstünlüğü ilkesi.</p>
+                </div>
+
+                <!-- Miras Kartı --><div class="bg-ataturk-darker p-8 rounded-lg shadow-xl border border-gray-800">
+                    <div class="flex items-center mb-4">
+                        <div class="p-3 bg-ataturk-gold/10 rounded-full mr-4">
+                            <!-- Icon: İnkılapçılık (İleri ok) --><svg class="w-8 h-8 text-ataturk-gold" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        </div>
+                        <h3 class="font-sans text-2xl font-bold text-ataturk-gold">İnkılapçılık</h3>
+                    </div>
+                    <p class="text-gray-300">Sürekli ilerleme, çağdaşlaşma ve "muasır medeniyetler" hedefi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer --><footer class="py-16 mt-20 border-t border-gray-700 bg-ataturk-darker">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p class="font-serif text-3xl lg:text-5xl text-white">1881 - ∞</p>
+            <p class="mt-4 text-lg">Mustafa Kemal Atatürk'ün anısına saygı ve minnetle.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
